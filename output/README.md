@@ -1,0 +1,1 @@
+This folder stores generated reports, visualizations, and exported files.

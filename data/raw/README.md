@@ -1,0 +1,1 @@
+This folder stores original source data and should never be modified directly.
