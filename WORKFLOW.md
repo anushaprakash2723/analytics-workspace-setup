@@ -33,3 +33,4 @@ Provides clear project history and supports automated changelog generation.
 * Every feature or fix starts with an issue.
 * Issues contain titles, descriptions, labels, and assignees.
 * Issues are closed automatically when the related PR is merged.
+Workflow reviewed for team collaboration.
