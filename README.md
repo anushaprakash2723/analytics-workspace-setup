@@ -41,3 +41,4 @@ Copy `.env.example` to `.env` and fill in your own values.
 
 Never commit `.env` to Git.
 Project setup completed for analytics workspace assignment.
+GitHub workflow documentation added.
